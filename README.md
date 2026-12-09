@@ -5,7 +5,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 # afterglow-bad-apple
 
-An [Afterglow](https://github.com/phosphor-works/Afterglow) package that plays the Bad Apple!! video as braille in a
+An [Afterglow](https://github.com/phosphorworks/Afterglow) package that plays the Bad Apple!! video as braille in a
 pane, in step with its audio. A render graph adds a phosphor decay and sparks to the picture, or shows it as a 3D field
 of boxes that bounce to the music.
 
@@ -33,7 +33,7 @@ Install the package in the package library of Afterglow, then turn it on.
 1. Clone the repository into the package library. The directory name must be `bad-apple`, the ID of the package:
 
    ```sh
-   git clone https://github.com/phosphor-works/afterglow-bad-apple \
+   git clone https://github.com/phosphorworks/afterglow-bad-apple \
        ~/.local/share/phosphor-works/afterglow/packages/bad-apple
    ```
 
